@@ -1,3 +1,3 @@
 Welcome to the sympy-paper wiki!
 
-[Papre Structure](Structure)
+[Paper Structure](Structure)
