@@ -2,13 +2,11 @@
 
 ## Introduction
 
-What sympy is, where to download etc.
+What sympy is, where to download etc. 
 
-## List of Features and how to use
+List other major CASs.
 
-Quick overview of the main modules, what it can do and so on. It should probably provide examples how to use sympy.
-
-We could also include the examples as a supplement. 
+Why SymPy. 
 
 ## Details about how sympy works inside
 
@@ -18,6 +16,18 @@ Assumptions
 
 Description of some algorithms (example: integration with Risch, Meijer G)
 
-## Conclusion
+Description of numerics/mpmath (Fredrik)
+
+## List of Features and how to use
+
+Quick overview of the main modules, what it can do and so on. It should probably provide examples how to use sympy.
+
+We could also include the examples as a supplement. 
+
+## Conclusion and future work
 
 ## References
+
+# Examples (Supplement)
+
+Examples for all major features. See https://github.com/asmeurer/sympy-paper/issues/5
