@@ -22,7 +22,7 @@ Description of numerics/mpmath (Fredrik)
 
 Quick overview of the main modules, what it can do and so on. It should probably provide examples how to use sympy.
 
-We could also include the examples as a supplement. 
+See also the supplement (below)
 
 ## Conclusion and future work
 
