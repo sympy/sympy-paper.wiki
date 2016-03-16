@@ -8,13 +8,17 @@ List other major CASs.
 
 Why SymPy. 
 
-## Details about how sympy works inside
+## Architecture
 
 Representing symbolic expressions using Python objects
 
 Assumptions
 
-Description of some algorithms (example: integration with Risch, Meijer G)
+Extensibility
+
+## Algorithms
+
+Description of some algorithms (example: integration with Risch, Meijer G, Gruntz, polys)
 
 Description of numerics/mpmath (Fredrik)
 
