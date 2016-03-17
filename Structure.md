@@ -10,6 +10,8 @@ Why SymPy.
 
 ## Architecture
 
+*I volunteer to write this section.* --Aaron
+
 Representing symbolic expressions using Python objects
 
 Assumptions
