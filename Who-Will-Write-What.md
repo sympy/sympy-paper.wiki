@@ -13,6 +13,6 @@ Ondřej: limits
 Francesco: comparison with Mathematica, pattern matching, tensor and diffgeom
 algorithms, sympy.stats
 
-Ashutosh: Risch, SymPy Gamma and Live
+Ashutosh: Risch, Group Theory, SymPy Gamma and Live
 
 Amit: Solvers and sets
