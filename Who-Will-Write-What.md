@@ -1,0 +1,18 @@
+# Who will write what
+
+Aaron: core, architecture
+
+Sumith: Polys, Logic module, dpll algorithm
+
+Jason: Physics, code generation
+
+Fredrik: mpmath, numerics
+
+Ondřej: limits
+
+Francesco: comparison with Mathematica, pattern matching, tensor and diffgeom
+algorithms, sympy.stats
+
+Ashutosh: Risch, SymPy Gamma and Live
+
+Amit: Solvers and sets
