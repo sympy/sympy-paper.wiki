@@ -15,7 +15,7 @@ algorithms, sympy.stats
 
 Ashutosh: Risch, Group Theory, SymPy Gamma and Live
 
-Amit: Solvers and sets
+Amit, Harsh: Solvers and sets
 
 Shivam: Series
 
