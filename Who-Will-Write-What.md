@@ -4,7 +4,7 @@ Aaron: core, architecture
 
 Sumith: Polys, Logic module, dpll algorithm
 
-Jason: Physics, code generation
+Jason: Physics, code generation, projects using SymPy
 
 Fredrik: mpmath, numerics
 
