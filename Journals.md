@@ -7,7 +7,7 @@
 | [Journal of statistical software](https://www.jstatsoft.org/index)               | FOAS (society)| 8.3               | 53 | 113 | no-limit      |
 | [Journal of Computational and Applied Mathematics](http://www.journals.elsevier.com/journal-of-computational-and-applied-mathematics/) | Elsevier | 40 | 58 | 1.37 |
 | [Applied Mathematics and Computation](http://www.journals.elsevier.com/applied-mathematics-and-computation/) | Elsevier |  57 | 76 | 1.69 |
-| [Journal of Open Research Software](http://openresearchsoftware.metajnl.com/) | SSI | -- | -- | none |
+| [Journal of Open Research Software](http://openresearchsoftware.metajnl.com/) | SSI | -- | -- | -- |
 
 (impact numbers from http://researchgate.com)
 
