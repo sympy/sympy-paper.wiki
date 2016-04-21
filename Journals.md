@@ -9,7 +9,7 @@
 | [Applied Mathematics and Computation](http://www.journals.elsevier.com/applied-mathematics-and-computation/) | Elsevier |  1.69 |  57 | 76 | |
 | [Journal of Open Research Software](http://openresearchsoftware.metajnl.com/) | SSI | -- | -- | -- |
 
-(impact numbers from http://researchgate.com)
+(impact numbers from http://researchgate.com, h5-index numbers from Google Scholar)
 
 ## Notes
 
