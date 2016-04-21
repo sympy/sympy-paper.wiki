@@ -1,10 +1,15 @@
 ## Summary
 
-| Journal                                       | Publisher     | 5yr Impact Factor |  Page Length  | URL           |
-| --------------------------------------------- | ------------- | -------------     | ------------- | ------------- |
-| Journal on Scientific Computing               | SIAM (society)| 2.4               | 20            | https://www.siam.org/journals/sisc.php |
-| Transactions on Mathematical Software (TOMS)  | ACM (society) | 3.14              | 20            | http://toms.acm.org/authors.cfm |
-| Journal of statistical software               | FOAS (society)| 8.3               | no-limit      |  https://www.jstatsoft.org/index |
+| Journal                                       | Publisher     | 5yr Impact Factor |  Page Length  | 
+| --------------------------------------------- | ------------- | -------------     | ------------- | 
+| [Journal on Scientific Computing](https://www.siam.org/journals/sisc.php) | SIAM (society)| 2.4               | 20            |  |
+| [Transactions on Mathematical Software (TOMS)](http://toms.acm.org/authors.cfm)  | ACM (society) | 3.14              | 20            | 
+| [Journal of statistical software](https://www.jstatsoft.org/index)               | FOAS (society)| 8.3               | no-limit      | 
+| [Journal of Computational and Applied Mathematics](http://www.journals.elsevier.com/journal-of-computational-and-applied-mathematics/) | Elsevier | 1.37 | |
+| [Applied Mathematics and Computation](http://www.journals.elsevier.com/applied-mathematics-and-computation/) | Elsevier | 1.69 | |
+| [Journal of Open Research Software](http://openresearchsoftware.metajnl.com/) | SSI | none | |
+
+(impact numbers from http://researchgate.com)
 
 ## Notes
 
