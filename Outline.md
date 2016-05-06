@@ -10,30 +10,90 @@ If you think a section should be there that isn't listed, add it.
 ## Proposed outline
 
 Introduction:
+
   - **Aaron**: 1
+  - **Jason**: 1
 
 Community:
+
+> How the community and development model contribute to the uniqueness of SymPy.
+
   - **Aaron**: 0.5 *At most. Can also be part of the introduction (in which case, 0).*
+  - **Jason**: 1 *I'd like use to show how we differ than other SciPy
+sub-communities in terms of number of contributors that have substantial number
+of commits and any other unique aspects that we have. I also would like to see
+this quote by Anthony expanded "the accessibility of the codebase and the
+community model allow SymPy to rapidly respond to the needs of the community of
+users without the knowledge or consent of the original developers.*
+
+SymPy's Role in the Scientific Python EcoSystem:
+
+> Explains how SymPy uses and is used by other software packages in the "SciPy
+> Stack".
+
+  - **Jason**: 1
 
 Architecture (including numerics):
+
+> Explanation of the main symbolic and numerical architectural design of SymPy.
+
   - **Aaron**: 7 *I more or less am happy with the architecture as it stands, length-wise.*
+  - **Jason**: 4 *I think that besides the core architecture this should be
+pushed to the supplement.*
 
 Features:
+
+> Explains some of the main features of SymPy and shows some examples of use.
+
   - **Aaron**: 5 *What is there is good, but it needs to be cut down.*
+  - **Jason**: 5
 
 Domain specific features:
+
+> Explanation of the capabilities of various domain specific packages in SymPy.
+
   - **Aaron**: 1 *No more than 1. Possibly less.*
+  - **Jason**: 0.5 *Any details should be in the supplement. This should simply
+mention that we have domain specific packages in SymPy, why, and very briefly
+what they are.*
 
 Uses of SymPy:
+
+> Software packages that use SymPy and projects that use SymPy.
+
   - **Aaron**: 2
+  - **Jason**: 0 *I broke this up into "Software projects that use SymPy" and
+"SymPy's Impact in Research, Education, and Industry" below.*
+
+Software projects that use SymPy:
+
+> Says that SymPy is used as a library and lists software projects that use
+> SymPy in this fashion.
+
+  - **Jason**: 0 *This could be a one or two sentences, maybe mentioning a
+couple of main ones like Sage, in the main text and the extenisive list should
+be in the supplement.*
+
+SymPy's Impact in Research, Education, and Industry:
+
+> Highlights examples of SymPy uses in research, education, and industry
+
+  - **Jason**: 4 *Some intro and about one page per domain.*
 
 Comparison with other CASs:
+
+> Shows how SymPy's features, performance, and usability compare to other CASs.
+
   - **Aaron**: 0 / 1.5 *I think based on the content we currently have, we should put this in the
 supplement. If we can get a more balanced comparison (more than just
 Mathematica), we can include it, but I'd say at no more than 1.5 pages.*
+  - **Jason**: 2 *I'd like to see more work on this section and inclusion of
+one or two other packages. Maybe a table of comparisons.*
 
 Conclusion:
+
   - **Aaron**: 0.5
+  - **Jason**: 0.5
 
 # Current paper outline
 
