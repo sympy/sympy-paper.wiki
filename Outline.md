@@ -19,12 +19,12 @@ Community:
 > How the community and development model contribute to the uniqueness of SymPy.
 
   - **Aaron**: 0.5 *At most. Can also be part of the introduction (in which case, 0).*
-  - **Jason**: 1 *I'd like use to show how we differ than other SciPy
+  - **Jason**: 1 *I'd like us to show how we differ than other SciPy
 sub-communities in terms of number of contributors that have substantial number
 of commits and any other unique aspects that we have. I also would like to see
 this quote by Anthony expanded "the accessibility of the codebase and the
 community model allow SymPy to rapidly respond to the needs of the community of
-users without the knowledge or consent of the original developers.*
+users without the knowledge or consent of the original developers".*
 
 SymPy's Role in the Scientific Python EcoSystem:
 
