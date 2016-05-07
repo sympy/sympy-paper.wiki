@@ -54,7 +54,7 @@ Domain specific features:
 > Explanation of the capabilities of various domain specific packages in SymPy.
 
   - **Aaron**: 1 *No more than 1. Possibly less.*
-  - **Jason**: ~0 *Any details should be in the supplement. This should simply
+  - **Jason**: 0.25 *Any details should be in the supplement. This should simply
 mention that we have domain specific packages in SymPy, why, and very briefly
 what they are.*
 
