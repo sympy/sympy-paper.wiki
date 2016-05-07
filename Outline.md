@@ -46,7 +46,8 @@ Features:
 > Explains some of the main features of SymPy and shows some examples of use.
 
   - **Aaron**: 5 *What is there is good, but it needs to be cut down.*
-  - **Jason**: 5
+  - **Jason**: 5 *If this is included, I can see 5 pages, but this seems more
+appropriate (and already exists) in our documentation.*
 
 Domain specific features:
 
