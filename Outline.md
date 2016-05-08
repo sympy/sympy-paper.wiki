@@ -57,6 +57,7 @@ Domain specific features:
   - **Jason**: 0.25 *Any details should be in the supplement. This should simply
 mention that we have domain specific packages in SymPy, why, and very briefly
 what they are.*
+  - **Brian**: 1 *Some of the domain specific stuff is really important, so we need to give some room for this*
 
 Uses of SymPy:
 
