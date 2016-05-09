@@ -58,6 +58,7 @@ Domain specific features:
 mention that we have domain specific packages in SymPy, why, and very briefly
 what they are.*
   - **Brian**: 1 *Some of the domain specific stuff is really important, so we need to give some room for this*
+  - **Ondřej**: 1-2 *It is important to have this*
 
 Uses of SymPy:
 
