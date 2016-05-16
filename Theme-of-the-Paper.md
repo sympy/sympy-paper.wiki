@@ -1,6 +1,6 @@
 The basic theme is: here is a new computer algebra system, this is what it can do, this is how it works
 
-The novel things that SymPy brings are:
+The novel things about SymPy are:
 
 * open source (BSD licensed)
 * Python
