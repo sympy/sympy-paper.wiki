@@ -2,7 +2,8 @@
 
 | Journal                                       | Publisher     | 5yr Impact Factor |  h5-index | h5-median | Page Length  |
 | --------------------------------------------- | ------------- | ----------------- | --------- | --------- | ------------ |
-| [Journal on Scientific Computing](https://www.siam.org/journals/sisc.php) | SIAM (society)| 2.4               | 44 | 68 | 20            |
+| [Journal on Scientific Computing (SISC)](https://www.siam.org/journals/sisc.php) | SIAM (society)| 2.4               | 44 | 68 | 20            |
+| [Journal on Computing (SICOMP)](https://www.siam.org/journals/sicomp.php) | SIAM (society)| --               | 36 | 56 | none            |
 | [Transactions on Software Engineering and Methodology (TOSEM)](http://tosem.acm.org/)  | ACM (society) | --              | 26 | 49 | --            |
 | [Transactions on Mathematical Software (TOMS)](http://toms.acm.org/authors.cfm)  | ACM (society) | --              | 26 | 44 | 20            |
 | [Journal of statistical software](https://www.jstatsoft.org/index)               | FOAS (society)| 8.3               | 53 | 113 | no-limit      |
