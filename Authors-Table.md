@@ -4,8 +4,10 @@
 | Author | Email | Institution | Institution Address |
 | :---   | :---  | :---        | :---                |
 | Aaron Meurer | asmeurer@gmail.com | University of South Carolina | 541 Main St., Columbia, SC 29201 |
+| Christopher P. Smith | smichr@gmail.com | Polar Semiconductor, Inc. | 2800 E. Old Shakopee Rd., Bloomington, MN 55425 |
 | Mateusz Paprocki | mattpap@gmail.com | Continuum Analytics, Inc. | 221 W. 6th St. #1550, Austin, TX 78701 USA |
 | Ondřej Čertík | certik@lanl.gov | Los Alamos National Laboratory | P.O. Box 1663, Los Alamos, New Mexico 87545, USA |
+| Sergey B. Kirpichev | skirpichev@gmail.com | Moscow State University, Faculty of Physics | Leninskie Gory, Moscow, 119991, Russia |
 | Matthew Rocklin | mrocklin@gmail.com | Continuum Analytics, Inc. | 221 W. 6th St. #1550, Austin, TX 78701 USA |
 | AMiT Kumar | dtu.amit@gmail.com | Delhi Technological University | Delhi Technological University, Shahbad Daulatpur, Bawana Road, New Delhi 110042, India |
 | Sergiu Ivanov | sergiu.ivanov@u-pec.fr | Université Paris Est Créteil | 61 av. Général de Gaulle, 94010 Créteil, France |
@@ -21,9 +23,11 @@
 | Fredrik Johansson | fredrik.johansson@gmail.com | INRIA Bordeaux-Sud-Ouest -- LFANT project-team | 200 Avenue de la Vieille Tour, 33405 Talence, France |
 | Fabian Pedregosa | f@bianp.net | INRIA -- SIERRA project-team | 2 Rue Simone IFF, 75012 Paris |
 | Matthew J. Curry | mattjcurry@gmail.com | Department of Physics and Astronomy, University of New Mexico | 1919 Lomas Blvd NE, Albuquerque, NM 87131 |
-| Ashutosh Saboo | ashutosh.saboo@gmail.com | Birla Institute of Technology and Science, Pilani, K.K. Birla Goa Campus | NH 17B Bypass Road, Zuarinagar, Sancoale, Goa 403726, India |
+| Andy R. Terrel | andy.terrel@gmail.com | Fashion Metric, Inc | 221 E. 9th St, Austin, TX 78681 |
+| Štěpán Roučka | stepan.roucka@mff.cuni.cz | Faculty of Mathematics and Physics, Charles University in Prague | V Holešovičkách 2, 180 00 Praha, Czech Republic |
+| Ashutosh Saboo | ashutosh.saboo96@gmail.com | Birla Institute of Technology and Science, Pilani, K.K. Birla Goa Campus | NH 17B Bypass Road, Zuarinagar, Sancoale, Goa 403726, India |
 | Isuru Fernando | isuru.11@cse.mrt.ac.lk | University of Moratuwa | Bandaranayake Mawatha, Katubedda, Moratuwa 10400, Sri Lanka |
-| Sumith | sumith@cse.iitb.ac.in | Indian Institute of Technology Bombay | Indian Institute of Technology Bombay, Powai, Mumbai, Maharashtra, India -- 400076 |
+| Sumith Kulal | sumith@cse.iitb.ac.in | Indian Institute of Technology Bombay | Indian Institute of Technology Bombay, Powai, Mumbai, Maharashtra, India -- 400076 |
 | Robert Cimrman | cimrman3@ntc.zcu.cz | New Technologies -- Research Centre, University of West Bohemia | Univerzitní 8, 306 14 Plzeň, Czech Republic |
 | Anthony Scopatz | scopatz@cec.sc.edu | University of South Carolina | 541 Main St., Columbia, SC, 29201 |
 
